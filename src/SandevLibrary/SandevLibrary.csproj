@@ -31,6 +31,12 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+	  <Content Include="README.md" Pack="true" PackagePath="\">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </Content>
+	</ItemGroup>
+
+	<ItemGroup>
 		<PackageReference Include="BCrypt.Net-Next" Version="4.*" />
 		<PackageReference Include="ClosedXML" Version="0.*" />
 		<PackageReference Include="Dapper" Version="2.*" />
@@ -67,16 +73,6 @@
 		<PackageReference Include="Npgsql" Version="11.*" />
 	</ItemGroup>
 
-	<!--<ItemGroup>
-		<Content Include="Asset\lib\**\*.*">
-			<Link>runtimes\%(RecursiveDir)%(FileName)%(Extension)</Link>
-			<PublishState>Included</PublishState>
-			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-			<Pack>true</Pack>
-			<Visible>False</Visible>
-			<IncludeInVsix>true</IncludeInVsix>
-		</Content>
-	</ItemGroup>-->
 	<Target Name="IronPdfChromeWindowsBuild" BeforeTargets="Build">
 		<Message Text="Copying IronPdf files from Asset\lib\runtimes to build directory for .NET Framework on Windows..." Importance="high" />
 		<ItemGroup>
