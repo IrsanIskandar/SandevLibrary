@@ -1,4 +1,5 @@
-﻿using System;
+using System;
+using System.ComponentModel;
 
 namespace SandevLibrary.SecurityAlgorithm;
 
@@ -6,6 +7,7 @@ namespace SandevLibrary.SecurityAlgorithm;
 /// BCrypt password hashing utility.
 /// One-way hashing (NO decrypt).
 /// </summary>
+[EditorBrowsable(EditorBrowsableState.Never)]
 public static class BCryptAlgorithm
 {
     private const int WorkFactor = 12;

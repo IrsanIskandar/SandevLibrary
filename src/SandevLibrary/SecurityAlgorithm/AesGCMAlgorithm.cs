@@ -1,8 +1,11 @@
-﻿using System;
+using System;
 using System.Security.Cryptography;
 using System.Text;
+using System.ComponentModel;
 
 namespace SandevLibrary.SecurityAlgorithm;
+
+[EditorBrowsable(EditorBrowsableState.Never)]
 
 public class AesGCMAlgorithm
 {

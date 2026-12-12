@@ -1,7 +1,8 @@
-﻿using System;
+using System;
 using System.Security.Cryptography;
 using System.Text;
 using TopSecret.Cryptography;
+using System.ComponentModel;
 
 namespace SandevLibrary.SecurityAlgorithm;
 
@@ -9,6 +10,7 @@ namespace SandevLibrary.SecurityAlgorithm;
 /// Argon2id password hashing utility.
 /// One-way hashing (NO decrypt).
 /// </summary>
+[EditorBrowsable(EditorBrowsableState.Never)]
 public static class Argon2Algorithm
 {
     private const int SaltSize = 16;       // 128-bit
