@@ -8,7 +8,7 @@
 [![.NET](https://img.shields.io/badge/.NET-8%20%7C%2010%20%7C%2011-512BD4)](https://dotnet.microsoft.com/)
 
 **Package:** `SandevLibrary`  
-**Current package version:** `2.9.0`  
+**Current package version:** `2.10.0`  
 **Author:** Irsan Iskandar  
 **Company:** Irsan.Dev  
 **Repository:** <https://github.com/IrsanIskandar/SandevLibrary>
@@ -52,7 +52,7 @@ Or add a package reference to your project:
 
 ```xml
 <ItemGroup>
-    <PackageReference Include="SandevLibrary" Version="2.9.0" />
+    <PackageReference Include="SandevLibrary" Version="2.10.0" />
 </ItemGroup>
 ```
 
@@ -226,7 +226,7 @@ SandevLibrary follows the package version declared in the project file.
 Current version:
 
 ```text
-2.9.0
+2.10.0
 ```
 
 Update the package, assembly, and file versions according to the release changes before publishing a new NuGet version. Consider using Semantic Versioning:
